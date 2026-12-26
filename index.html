@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10243b">
+<meta name="description" content="ALPHEXPlus DXF for CNC — CNC DXF designs, measuring tools, stainless steel pipes, sheets, coils and direct business enquiries across India.">
+<title>ALPHEXPlus™ | DXF for CNC & Stainless Steel</title>
+<style>
+:root{--navy:#10243b;--navy2:#173a59;--blue:#1769aa;--cyan:#20b8c8;--orange:#f28b35;--ink:#17283a;--muted:#627386;--bg:#f4f7fb;--line:#dce5ee;--white:#fff;--green:#16845b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0b1b2b30}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}.brand{font-size:1.25rem;font-weight:900;letter-spacing:.3px}.brand span{color:#62dce4}.tagline{font-size:.72rem;color:#c6d8e8;letter-spacing:1.4px}.links{display:flex;gap:17px;align-items:center;flex-wrap:wrap;font-size:.9rem}.links a:hover{color:#73e2e8}
+.menu{display:none;background:transparent;color:white;border:1px solid #ffffff55;padding:8px 11px;border-radius:8px}
+.hero{background:linear-gradient(120deg,#10243b 0%,#174e73 62%,#137f91 100%);color:#fff;padding:72px 0 64px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff20;border-radius:50%;right:-90px;top:-120px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:38px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:#8de7eb;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.2rem,5vw,4.25rem);line-height:1.08;margin:12px 0 18px;max-width:760px}
+.hero p{color:#e1edf5;font-size:1.08rem;max-width:670px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;font-weight:800;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.primary{background:var(--orange);color:#182638}.light{background:#fff;color:var(--navy)}.outline{border-color:#ffffff88;color:#fff}
+.hero-panel{background:#ffffff12;border:1px solid #ffffff35;border-radius:18px;padding:24px;backdrop-filter:blur(4px)}
+.hero-panel h3{margin:0 0 12px;font-size:1.2rem}.hero-panel ul{margin:0;padding-left:20px;color:#e4f1f8}.hero-panel li{margin:8px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:24px}.stat{background:#ffffff12;border:1px solid #ffffff25;border-radius:12px;padding:12px}.stat b{display:block;font-size:1.15rem}.stat small{color:#d4e7ef}
+section{padding:62px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 30px}.section-head .eyebrow{color:var(--blue)}h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.15;margin:8px 0 10px;color:var(--navy)}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 6px 20px #17324b0a}
+.art{height:165px;background:linear-gradient(135deg,#eaf3fa,#d9edf1);display:flex;align-items:center;justify-content:center;padding:18px}
+.art svg{width:100%;height:100%;max-width:300px}
+.card-body{padding:19px}.card h3{margin:0 0 7px;color:var(--navy);font-size:1.1rem}.card p{margin:0 0 14px;color:var(--muted);font-size:.93rem}.pill{display:inline-block;background:#e8f4fa;color:#1769aa;padding:5px 9px;border-radius:20px;font-size:.75rem;font-weight:800;margin:0 5px 7px 0}
+.card .btn{width:100%;padding:10px}.whatsapp{background:#168b58;color:white}.email{background:var(--navy);color:white}
+.soft{background:#eaf1f7}.dark{background:var(--navy);color:#fff}.dark h2{color:#fff}.dark .section-head p{color:#d1deea}.dark .section-head .eyebrow{color:#76e0e6}
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.category{background:#fff;border:1px solid var(--line);padding:18px;border-radius:13px;font-weight:800;color:var(--navy);display:flex;gap:12px;align-items:center}.category .ico{font-size:1.65rem}
+.enquiry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.enquiry-type{padding:17px;background:#ffffff12;border:1px solid #ffffff30;border-radius:12px}.enquiry-type b{display:block;font-size:1.02rem}.enquiry-type span{font-size:.84rem;color:#d0e0eb}
+.form-box{max-width:760px;margin:auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 8px 28px #10243b0d}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-weight:700;font-size:.88rem}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd7e2;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:100px;resize:vertical}.form-box .btn{width:100%;margin-top:16px}
+.note{font-size:.82rem;color:var(--muted);margin:12px 0 0}.contact-strip{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+footer{background:#0b1b2b;color:#d2deea;padding:32px 0;text-align:center}footer strong{color:#fff}footer p{margin:7px 0;font-size:.9rem}
+.smallprint{font-size:.78rem;color:#a9bdcd;max-width:850px;margin:14px auto 0}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.category-grid{grid-template-columns:repeat(2,1fr)}.links{display:none;position:absolute;left:0;right:0;top:65px;background:var(--navy);padding:16px 4%;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}}
+@media(max-width:560px){.grid,.category-grid,.enquiry-grid{grid-template-columns:1fr}.hero{padding:52px 0}.stats{grid-template-columns:1fr 1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.nav{padding:12px 0}section{padding:48px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">ALPHEX<span>Plus™</span><div class="tagline">DXF FOR CNC • INDUSTRIAL ENQUIRIES</div></a>
+    <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+    <nav class="links" id="navLinks">
+      <a href="#dxf">Free DXF</a><a href="#cnc">CNC Products</a><a href="#steel">Stainless Steel</a><a href="#business">Business Network</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">CNC designs • Steel products • Direct enquiries</div>
+      <h1>Design. Manufacture. Connect.</h1>
+      <p>One place for CNC DXF design enquiries and stainless steel product connections — Pipes, Sheets, Coils and more. Serving business enquiries across India.</p>
+      <div class="actions">
+        <a class="btn primary" href="#dxf">Explore DXF Designs</a>
+        <a class="btn light" href="#steel">Explore Stainless Steel</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>DXF</b><small>CNC design enquiries</small></div>
+        <div class="stat"><b>SS</b><small>Pipe • Sheet • Coil</small></div>
+        <div class="stat"><b>India</b><small>Business enquiries</small></div>
+      </div>
+    </div>
+    <aside class="hero-panel">
+      <h3>ALPHEXPlus™ Business Desk</h3>
+      <ul><li>Free DXF sample requests</li><li>Measuring scales & radius gauges</li><li>Stainless steel product enquiries</li><li>Manufacturer, supplier, buyer & dealer connections</li><li>Bulk order and export enquiries</li></ul>
+    </aside>
+  </div>
+</section>
+
+<section id="dxf">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">CNC design library</div><h2>Free DXF for CNC</h2><p>Explore design categories and request available free sample DXF files. Availability and usage terms will be confirmed before sharing.</p></div>
+    <div class="grid">
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Decorative CNC panel preview"><rect x="20" y="12" width="260" height="126" rx="8" fill="none" stroke="#1769aa" stroke-width="4"/><path d="M35 75 Q75 15 115 75 T195 75 T265 75 M35 75 Q75 135 115 75 T195 75 T265 75" fill="none" stroke="#20a9b8" stroke-width="3"/><circle cx="150" cy="75" r="25" fill="none" stroke="#f28b35" stroke-width="4"/></svg></div><div class="card-body"><h3>Decorative CNC Patterns</h3><p>Decorative panel and ornamental pattern design enquiries.</p><span class="pill">Free sample request</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20want%20to%20request%20a%20free%20CNC%20DXF%20sample." target="_blank" rel="noopener">Request Free DXF</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="CNC nesting layout preview"><rect x="24" y="15" width="252" height="120" rx="5" fill="none" stroke="#1769aa" stroke-width="3"/><g fill="none" stroke="#20a9b8" stroke-width="2.5"><circle cx="65" cy="52" r="24"/><rect x="105" y="28" width="62" height="48" rx="5"/><path d="M205 30 l28 24 -28 24 -28 -24z"/><circle cx="75" cy="105" r="17"/><rect x="117" y="91" width="45" height="28"/><path d="M207 88 l20 18 -20 18 -20 -18z"/></g></svg></div><div class="card-body"><h3>CNC Nesting Designs</h3><p>Part layouts and material-use planning design enquiries.</p><span class="pill">Custom enquiry</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20need%20CNC%20nesting%20DXF%20designs." target="_blank" rel="noopener">Enquire on WhatsApp</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Laser cut geometry preview"><path d="M150 12 L178 48 225 35 216 81 270 105 218 121 198 139 150 117 102 139 82 121 30 105 84 81 75 35 122 48Z" fill="none" stroke="#1769aa" stroke-width="3"/><circle cx="150" cy="77" r="28" fill="none" stroke="#f28b35" stroke-width="4"/><circle cx="150" cy="77" r="8" fill="#20a9b8"/></svg></div><div class="card-body"><h3>Laser Cutting DXF</h3><p>Custom profiles, cut parts and laser-ready design requests.</p><span class="pill">Custom DXF</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20need%20a%20custom%20laser%20cutting%20DXF." target="_blank" rel="noopener">Request a Design</a></div></article>
+    </div>
+    <p class="note" style="text-align:center">Note: These are illustrative previews, not downloadable DXF files. Free sample files will be added when the actual files and permissions are supplied.</p>
+  </div>
+</section>
+
+<section class="soft" id="cnc">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">CNC tools & custom work</div><h2>Measuring Tools & Custom DXF</h2><p>Contact us for dimensions, availability and pricing. All prices are confirmed by enquiry.</p></div>
+    <div class="grid">
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Straight measuring scale illustration"><rect x="18" y="52" width="264" height="48" rx="5" fill="#d7e8f2" stroke="#1769aa" stroke-width="3"/><path d="M32 52v22 M48 52v13 M64 52v22 M80 52v13 M96 52v22 M112 52v13 M128 52v22 M144 52v13 M160 52v22 M176 52v13 M192 52v22 M208 52v13 M224 52v22 M240 52v13 M256 52v22" stroke="#173a59" stroke-width="2"/><text x="150" y="91" text-anchor="middle" font-size="13" fill="#173a59">MEASURING SCALE</text></svg></div><div class="card-body"><h3>Straight Measuring Scale</h3><p>Illustrative reference: 650 × 30 mm, 0–600 mm marking. Confirm specifications before order.</p><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%2C%20please%20share%20price%20and%20details%20for%20Straight%20Measuring%20Scale." target="_blank" rel="noopener">Contact for Price</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Right angle measuring scale illustration"><path d="M55 25 H250 V65 H95 V128 H55Z" fill="#d7e8f2" stroke="#1769aa" stroke-width="3"/><path d="M100 25v15 M120 25v10 M140 25v15 M160 25v10 M180 25v15 M200 25v10 M220 25v15 M55 45h15 M55 65h10 M55 85h15 M55 105h10" stroke="#173a59" stroke-width="2"/><text x="166" y="55" font-size="12" fill="#173a59">SCALE</text></svg></div><div class="card-body"><h3>Right Angle Measuring Scale</h3><p>Illustrative reference: 500 × 200 mm, R12. Final dimensions subject to confirmation.</p><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%2C%20please%20share%20price%20and%20details%20for%20Right%20Angle%20Measuring%20Scale." target="_blank" rel="noopener">Contact for Price</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Radius gauge illustration"><path d="M55 112 A95 95 0 0 1 245 112" fill="none" stroke="#1769aa" stroke-width="9"/><path d="M80 112 A70 70 0 0 1 220 112 M105 112 A45 45 0 0 1 195 112" fill="none" stroke="#20a9b8" stroke-width="5"/><path d="M55 112H245" stroke="#f28b35" stroke-width="3"/></svg></div><div class="card-body"><h3>Inner & Outer Radius Gauges</h3><p>Radius gauge sets and custom measuring tools for workshop use.</p><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%2C%20I%20am%20interested%20in%20Inner%20and%20Outer%20Radius%20Gauges." target="_blank" rel="noopener">Contact for Price</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="steel">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Stainless steel products</div><h2>Stainless Steel Pipe, Sheet & Coil</h2><p>Send your required grade, size, thickness, finish and quantity. Product availability, specifications and pricing are confirmed directly by the business.</p></div>
+    <div class="grid">
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Stainless steel pipes illustration"><ellipse cx="86" cy="50" rx="35" ry="17" fill="#dce7ed" stroke="#607d8b" stroke-width="3"/><path d="M51 50v58c0 10 70 10 70 0V50" fill="#b8cbd5" stroke="#607d8b" stroke-width="3"/><ellipse cx="86" cy="108" rx="35" ry="17" fill="#a8bec9" stroke="#607d8b" stroke-width="3"/><ellipse cx="198" cy="50" rx="35" ry="17" fill="#eaf0f3" stroke="#607d8b" stroke-width="3"/><path d="M163 50v58c0 10 70 10 70 0V50" fill="#c6d5dc" stroke="#607d8b" stroke-width="3"/><ellipse cx="198" cy="108" rx="35" ry="17" fill="#aec2cc" stroke="#607d8b" stroke-width="3"/></svg></div><div class="card-body"><h3>SS Pipes & Tubes</h3><p>Round, square and rectangular pipe/tube enquiries. Share grade, size, thickness and required quantity.</p><span class="pill">Pipe</span><span class="pill">Tube</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20need%20a%20quotation%20for%20Stainless%20Steel%20Pipes%20or%20Tubes." target="_blank" rel="noopener">Get a Pipe Quote</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Stainless steel sheet illustration"><path d="M42 47 205 18 264 49 100 80Z" fill="#edf3f6" stroke="#607d8b" stroke-width="3"/><path d="M42 47v62l58 29V80Z" fill="#b7c9d2" stroke="#607d8b" stroke-width="3"/><path d="M100 80v58l164-29V49Z" fill="#d4e0e6" stroke="#607d8b" stroke-width="3"/></svg></div><div class="card-body"><h3>SS Sheets & Plates</h3><p>Sheet and plate enquiries by grade, thickness, width, length and surface finish.</p><span class="pill">Sheet</span><span class="pill">Plate</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20need%20a%20quotation%20for%20Stainless%20Steel%20Sheets%20or%20Plates." target="_blank" rel="noopener">Get a Sheet Quote</a></div></article>
+      <article class="card"><div class="art"><svg viewBox="0 0 300 150" role="img" aria-label="Stainless steel coil illustration"><ellipse cx="150" cy="76" rx="96" ry="48" fill="#c6d5dc" stroke="#607d8b" stroke-width="3"/><ellipse cx="150" cy="76" rx="58" ry="29" fill="#f7fafb" stroke="#607d8b" stroke-width="3"/><ellipse cx="150" cy="76" rx="24" ry="12" fill="#b3c5ce" stroke="#607d8b" stroke-width="3"/><path d="M54 76v20c0 27 43 48 96 48s96-21 96-48V76" fill="#b4c8d1" stroke="#607d8b" stroke-width="3"/><path d="M92 95c20 19 96 19 116 0" fill="none" stroke="#fff" stroke-width="3"/></svg></div><div class="card-body"><h3>SS Coils</h3><p>Coil enquiries by grade, thickness, width, finish and approximate weight.</p><span class="pill">Coil</span><span class="pill">Bulk</span><a class="btn whatsapp" href="https://wa.me/917600337483?text=Hello%20ALPHEXPlus%2C%20I%20need%20a%20quotation%20for%20Stainless%20Steel%20Coils." target="_blank" rel="noopener">Get a Coil Quote</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="business">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">All India business network</div><h2>Connect Directly for Business</h2><p>Enquiries welcomed from manufacturers, suppliers, buyers, bulk purchasers, dealers and exporters across India.</p></div>
+    <div class="enquiry-grid">
+      <div class="enquiry-type"><b>Manufacturer</b><span>Manufacturing and production enquiries</span></div>
+      <div class="enquiry-type"><b>Supplier</b><span>Product supply and availability enquiries</span></div>
+      <div class="enquiry-type"><b>Buyer</b><span>Purchase requirements and sourcing</span></div>
+      <div class="enquiry-type"><b>Bulk Order</b><span>Large quantity and repeat requirements</span></div>
+      <div class="enquiry-type"><b>All India Dealer</b><span>Dealer and distribution enquiries</span></div>
+      <div class="enquiry-type"><b>Exporter</b><span>Export and international trade enquiries</span></div>
+    </div>
+    <div class="actions" style="justify-content:center"><a class="btn primary" href="#contact">Send Business Enquiry</a></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Contact for price</div><h2>Send Your Enquiry</h2><p>Fill in the details and continue to WhatsApp with your enquiry message ready to send.</p></div>
+    <form class="form-box" id="enquiryForm">
+      <div class="form-grid">
+        <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+        <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" inputmode="tel" placeholder="Enter phone number"></div>
+        <div class="field"><label for="role">Business type *</label><select id="role" name="role" required><option value="">Select business type</option><option>Manufacturer</option><option>Supplier</option><option>Buyer</option><option>Bulk Order</option><option>All India Dealer</option><option>Exporter</option></select></div>
+        <div class="field"><label for="product">Product / service *</label><select id="product" name="product" required><option value="">Select requirement</option><option>Free DXF for CNC</option><option>CNC Nesting / Laser Cutting DXF</option><option>Measuring Scale / Radius Gauge</option><option>Stainless Steel Pipe / Tube</option><option>Stainless Steel Sheet / Plate</option><option>Stainless Steel Coil</option><option>Other / Custom Enquiry</option></select></div>
+        <div class="field full"><label for="details">Requirement details</label><textarea id="details" name="details" placeholder="Mention grade, size, thickness, quantity, delivery location or DXF requirements."></textarea></div>
+      </div>
+      <button class="btn whatsapp" type="submit">Continue to WhatsApp Enquiry</button>
+      <p class="note">Your message will open in WhatsApp. Please review and press Send in WhatsApp. This website does not automatically submit or store enquiry data.</p>
+      <div class="contact-strip"><a class="btn email" href="mailto:alphexplusdxf@gmail.com?subject=ALPHEXPlus%20Business%20Enquiry">Email: alphexplusdxf@gmail.com</a><a class="btn whatsapp" href="https://wa.me/917600337483" target="_blank" rel="noopener">WhatsApp: +91 76003 37483</a></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>ALPHEXPlus™ DXF FOR CNC</strong>
+    <p>CNC DXF Design Enquiries • Stainless Steel Pipes, Sheets & Coils • All India Business Enquiries</p>
+    <p><a href="mailto:alphexplusdxf@gmail.com">alphexplusdxf@gmail.com</a> &nbsp;|&nbsp; <a href="https://wa.me/917600337483" target="_blank" rel="noopener">+91 76003 37483</a></p>
+    <p class="smallprint">Product illustrations are indicative only. Specifications, stock, pricing, manufacturer/supplier status, delivery and export arrangements must be verified directly before any transaction. “Free DXF” requests are subject to availability and usage permissions. Online payment, OTP login, verified supplier listings and secure DXF delivery are not enabled on this static website.</p>
+    <p class="smallprint">© <span id="year"></span> ALPHEXPlus™. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navLinks').classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navLinks').classList.remove('open')));
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const data=new FormData(this);
+  const message=[
+    'Hello ALPHEXPlus, I want to make a business enquiry.',
+    'Name: '+(data.get('name')||''),
+    'Phone: '+(data.get('phone')||'Not provided'),
+    'Business Type: '+(data.get('role')||''),
+    'Product / Service: '+(data.get('product')||''),
+    'Details: '+(data.get('details')||'Not provided')
+  ].join('\n');
+  window.open('https://wa.me/917600337483?text='+encodeURIComponent(message),'_blank','noopener');
+});
+</script>
+</body>
+</html>
